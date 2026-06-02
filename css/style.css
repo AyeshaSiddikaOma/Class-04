@@ -1,0 +1,130 @@
+*{
+    margin:0;
+    padding:0;
+}
+.parent{
+display: flex;
+justify-content: end;
+justify-content: space-between;
+justify-content: space-evenly;
+justify-content: space-around;
+}
+.childone{
+    width:200px;
+    height:200px;
+    background:pink;
+}
+
+.childtwo{
+    width:200px;
+    height:200px;
+    background:blue;
+}
+/* positiion */
+*{
+    margin:0;
+    padding:0;
+}
+.parent{
+    width:600px;
+    height:500px;
+    background-color: teal;
+    position:relative;
+    margin:0 auto;
+}
+.one{
+    width:100px;
+    height:100px;
+    background:red;
+    position:absolute;
+    top:0;
+    left:0;
+}
+.two{
+    
+    width:100px;
+    height:100px;
+    background:red;
+    position:absolute;
+    top:0;
+    right:0;
+}
+
+.three{
+    width:100px;
+    height:100px;
+    background:red;
+    position:absolute;
+    bottom:0;
+    left:0;
+}
+
+.four{
+    width:100px;
+    height:100px;
+    background:red;
+    position:absolute;
+    bottom:0;
+    right:0;
+}
+.five{
+    width:100px;
+    height:100px;
+    background:red;
+    position:absolute;
+    top:0;
+    left:50%;
+    transform: translateX(-50%);
+}
+.six{
+    width:100px;
+    height:100px;
+    background:red;
+    position:absolute;
+    bottom:0;
+    left:50%;
+    transform: translateX(-50%);
+}
+
+.seven{
+    width:100px;
+    height:100px;
+    background:red;
+    position:absolute;
+    top:50%;
+    left:0;
+    transform: translateY(-50%);
+}
+
+.eight{
+    width:100px;
+    height:100px;
+    background:red;
+    position:absolute;
+    top:50%;
+    right:0;
+    transform: translateY(-50%);
+}
+.nine{
+    width:100px;
+     height:100px;
+    background:red;
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+   
+    
+
+}
+
+.nineone{
+    width:20px;
+    height:20px;
+    background: yellow;
+    position:absolute;
+    left:50%;
+    top:50%;
+       transform:translate(-50%,-50%);
+
+}
